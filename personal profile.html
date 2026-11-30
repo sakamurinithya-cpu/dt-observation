@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | Student Profile</title>
+    <style>
+        :root {
+            --primary: #673ab7; --secondary: #ede7f6;
+            --dark: #24183d; --light: #ffffff;
+            --accent: #ffb74d;
+        }
+        * {
+            box-sizing: border-box; margin: 0;
+            padding: 0;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: Arial, sans-serif; line-height: 1.6;
+            color: var(--dark); background: #faf8ff;
+        }
+        header {
+            position: sticky; top: 0;
+            z-index: 10; background: var(--primary);
+            color: var(--light); box-shadow: 0 3px 12px #0002;
+        }
+        .nav {
+            max-width: 1100px; margin: auto;
+            padding: 16px 22px; display: flex;
+            justify-content: space-between; align-items: center;
+            gap: 18px;
+        }
+        .logo {
+            font-size: 1.25rem; font-weight: bold;
+            letter-spacing: 1px;
+        }
+        nav {
+            display: flex; flex-wrap: wrap;
+            gap: 16px;
+        }
+        nav a {
+            color: white; text-decoration: none;
+            font-weight: bold; transition: color 0.25s, transform 0.25s;
+        }
+        nav a:hover {
+            color: var(--accent); transform: translateY(-2px);
+        }
+        .hero {
+            min-height: 390px; padding: 70px 22px;
+            display: grid; place-items: center;
+            text-align: center; color: white;
+            background: linear-gradient(135deg, #4527a0, #9575cd);
+        }
+        .hero h1 {
+            font-size: clamp(2rem, 5vw, 3.5rem); margin-bottom: 12px;
+        }
+        .hero p {
+            max-width: 650px; margin: 0 auto 24px;
+            font-size: 1.1rem;
+        }
+        .button {
+            display: inline-block; padding: 11px 20px;
+            border-radius: 24px; background: var(--accent);
+            color: #2d2045; text-decoration: none;
+            font-weight: bold; transition: transform 0.25s, box-shadow 0.25s;
+        }
+        .button:hover {
+            transform: translateY(-3px); box-shadow: 0 7px 16px #0003;
+        }
+        section {
+            max-width: 1100px; margin: auto;
+            padding: 55px 22px; scroll-margin-top: 80px;
+        }
+        .section-title {
+            text-align: center; color: var(--primary);
+            font-size: 2rem; margin-bottom: 10px;
+        }
+        .section-intro {
+            text-align: center; max-width: 700px;
+            margin: 0 auto 28px;
+        }
+        .grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white; padding: 22px;
+            border-radius: 15px; border: 1px solid #e4dcf4;
+            box-shadow: 0 5px 16px #35205b12; transition: transform 0.25s, box-shadow 0.25s;
+        }
+        .card:hover {
+            transform: translateY(-5px); box-shadow: 0 10px 24px #35205b20;
+        }
+        .card h3 {
+            color: var(--primary); margin-bottom: 8px;
+        }
+        .tag {
+            display: inline-block; background: var(--secondary);
+            color: var(--primary); border-radius: 15px;
+            padding: 5px 10px; margin: 4px 3px 0 0;
+            font-size: 0.9rem;
+        }
+        .skills-list {
+            display: flex; justify-content: center;
+            flex-wrap: wrap; gap: 10px;
+        }
+        .contact-box {
+            max-width: 650px; margin: auto;
+            padding: 28px; background: white;
+            border-radius: 15px; box-shadow: 0 5px 16px #35205b12;
+            text-align: center;
+        }
+        .contact-box p {
+            margin: 8px 0;
+        }
+        footer {
+            background: var(--dark); color: white;
+            text-align: center; padding: 22px;
+        }
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(18px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .hero-content {
+            animation: fadeUp 0.9s ease-out both;
+        }
+        @media (max-width: 650px) {
+            .nav {
+                flex-direction: column;
+            }
+            nav {
+                justify-content: center; gap: 10px;
+            }
+            .hero {
+                min-height: 330px; padding: 48px 18px;
+            }
+            section {
+                padding: 40px 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="nav">
+            <div class="logo">MY PORTFOLIO</div>
+            <nav aria-label="Main navigation">
+                <a href="#about">About</a>
+                <a href="#education">Education</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1>Hello,I'm S.Nithya</h1><br><h1> I'm a Student Developer</h1>
+                <p>First-year B.Tech CSE (AIML) student who enjoys Python, web development, and learning new technology.</p>
+                <a class="button" href="#projects">Explore My Work</a>
+            </div>
+        </section>
+        <section id="about">
+            <h2 class="section-title">About Me</h2>
+            <p class="section-intro">I am S.Nithya.I am a curious learner who enjoys solving problems, building small projects, and improving my technical and communication skills.</p>
+            <div class="grid">
+                <article class="card">
+                    <h3>My Goal</h3>
+                    <p>To become a skilled developer and use AI to create useful solutions for everyday problems.</p>
+                </article>
+                <article class="card">
+                    <h3>My Interests</h3>
+                    <p>Programming, artificial intelligence, travelling, sports, and discovering new ideas.</p>
+                </article>
+                <article class="card">
+                    <h3>My Strengths</h3>
+                    <p>Curiosity, teamwork, patience, willingness to learn, and a positive attitude.</p>
+                </article>
+            </div>
+        </section>
+        <section id="education">
+            <h2 class="section-title">Education</h2>
+            <p class="section-intro">My academic journey and learning goals.</p>
+            <div class="grid">
+                <article class="card">
+                    <h3>B.Tech - CSE (AIML)</h3>
+                    <p><strong>Institution:</strong> NRI UNIVERSITY</p>
+                    <p><strong>Location:</strong> Vijayawada</p>
+                    <p>Learning programming, mathematics, and AI fundamentals.</p>
+                </article>
+                <article class="card">
+                    <h3>Intermediate</h3>
+                    <p><strong>Institution:</strong> HIMAJA JR COLLEGE</p>
+                    <p><strong>Focus:</strong> Science and mathematics</p>
+                    <p>Built the foundation for engineering studies.</p>
+                </article>
+                <article class="card">
+                    <h3>School Education</h3>
+                    <p><strong>School:</strong> HIMAJA E.M SCHOOL</p>
+                    <p>Developed basic academic and teamwork skills.</p>
+                </article>
+            </div>
+        </section>
+        <section id="skills">
+            <h2 class="section-title">Technical Skills</h2>
+            <p class="section-intro">Skills I am learning and practising.</p>
+            <div class="skills-list">
+                <span class="tag">Python Basics</span>
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">Problem Solving</span>
+                <span class="tag">Prompt Engineering</span>
+                <span class="tag">Teamwork</span>
+                <span class="tag">Communication</span>
+            </div>
+        </section>
+        <section id="hobbies">
+            <h2 class="section-title">Hobbies</h2>
+            <div class="grid">
+                <article class="card"><h3>Learning</h3><p>I enjoy learning new concepts and exploring useful tools.</p></article>
+                <article class="card"><h3>Sports</h3><p>Sports help me stay active and learn teamwork.And I Love Playing Sports</p></article>
+                <article class="card"><h3>Travelling</h3><p>Visiting new places helps me discover different experiences.</p></article>
+            </div>
+        </section>
+        <section id="projects">
+            <h2 class="section-title">My Projects</h2>
+            <p class="section-intro">Beginner projects that help me practise what I learn.</p>
+            <div class="grid">
+                <article class="card"><h3>Student Portfolio</h3><p>A responsive webpage presenting my profile and skills.</p><span class="tag">HTML</span><span class="tag">CSS</span></article>
+                <article class="card"><h3>Marks Calculator</h3><p>A Python program that calculates highest, lowest, and average marks.</p><span class="tag">Python</span></article>
+                <article class="card"><h3>Shopping Interface</h3><p>A sample product page with categories and shopping buttons.</p><span class="tag">Web Design</span></article>
+            </div>
+        </section>
+        <section id="achievements">
+            <h2 class="section-title">Achievements</h2>
+            <div class="grid">
+                <article class="card"><h3>Learning AI</h3><p>Practised the basics of Python programming.</p></article>
+                <article class="card"><h3>Web Design Practice</h3><p>Created pages using HTML structure and CSS styling.</p></article>
+                <article class="card"><h3>Personal Growth</h3><p>Working to improve English communication and confidence.</p></article>
+            </div>
+        </section>
+        <section id="resume">
+            <h2 class="section-title">Resume</h2>
+            <div class="contact-box">
+                <p>Use this section to add a link to your resume PDF.</p>
+                <a class="button" href="#contact">Request Resume</a>
+            </div>
+        </section>
+        <section id="contact">
+            <h2 class="section-title">Contact Me</h2>
+            <div class="contact-box">
+                <p><strong>Email:</strong> sakamurinithya@gmail.com</p>
+                <p><strong>Phone:</strong> +91-1234567891</p>
+                <p><strong>Location:</strong> Vijayawada, Andhra Pradesh</p>
+                <p>Feel free to contact me about learning and project ideas.</p>
+                <a class="button" href="mailto:yourname@example.com">Send Email</a>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 My Portfolio. Created with HTML and CSS.</p>
+         
+    </footer>
+</body>
+</html>
